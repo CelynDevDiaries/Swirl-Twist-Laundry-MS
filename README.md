@@ -1,4 +1,4 @@
-# Swirl & Twist Laundry Shop
+<img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/8cbeac3c-3a31-47bf-b16e-e082731226e0" /># Swirl & Twist Laundry Shop
 
 Swirl & Twist is a Laravel-based multi-role web app (Admin, Staff, Customer) to manage laundry bookings, payments, equipment, and customer operations with a modern responsive UI.
 
@@ -17,11 +17,7 @@ Swirl & Twist is a Laravel-based multi-role web app (Admin, Staff, Customer) to 
   - npm run dev (Vite dev) or npm run build (production)
 - Caches (if needed)
   - php artisan config:clear && php artisan cache:clear && php artisan view:clear
-
-## Screenshots / Examples
-- Homepage: resources/views/welcome.blade.php (public landing)
-- Customer dashboard and sidebar: resources/views/layouts/NavigationPartials/
-- Profile page: resources/views/profile/edit.blade.php
+    
 
 ## Features (with CRUD mapping)
 - Bookings (Customer)
@@ -45,6 +41,28 @@ Swirl & Twist is a Laravel-based multi-role web app (Admin, Staff, Customer) to 
 - Backend: app/Http/Controllers, app/Models, routes/web.php, database/migrations|seeders
 - Frontend: resources/views (Blade), resources/css & resources/js (Vite), resources/img
 - Public web root: public/
+
+## Screenshots / Examples
+
+## Homepage
+
+<img width="1892" height="912" alt="Screenshot 2026-04-25 121455" src="https://github.com/user-attachments/assets/e4a2f5a9-d53f-418b-b59b-e9189a76c8e0" />
+<img width="1884" height="908" alt="Screenshot 2026-04-25 121606" src="https://github.com/user-attachments/assets/37f7177e-206f-4449-b12c-77f45169795b" />
+<img width="1881" height="911" alt="Screenshot 2026-04-25 121624" src="https://github.com/user-attachments/assets/e207874b-9fd4-4611-8f1c-96a662117ffc" />
+
+## Contact
+
+<img width="1886" height="910" alt="Screenshot 2026-04-25 122651" src="https://github.com/user-attachments/assets/ecc5c8ba-181d-488f-86ec-e475ca20a13f" />
+
+## Login / SignUp
+
+<img width="1919" height="917" alt="Screenshot 2026-04-25 123101" src="https://github.com/user-attachments/assets/c0e30e7e-4b1f-4b5b-9396-5067f2d82029" />
+<img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/facf2f85-a903-470a-964d-b6f17fda7bbd" />
+
+Dashboard
+<img width="1895" height="919" alt="Screenshot 2026-04-25 123128" src="https://github.com/user-attachments/assets/6953f902-81da-4316-9a81-c2bef7d26c72" />
+<img width="1888" height="911" alt="Screenshot 2026-04-25 123203" src="https://github.com/user-attachments/assets/020392a4-8c2e-4c34-adb6-ab8acbbdb458" />
+<img width="1895" height="908" alt="Screenshot 2026-04-25 123236" src="https://github.com/user-attachments/assets/3f92a6a6-3d93-4acd-895c-9be62b9ab01e" />
 
 ---
 
