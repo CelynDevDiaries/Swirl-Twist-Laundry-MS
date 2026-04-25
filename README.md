@@ -1,5 +1,3 @@
-<img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/8cbeac3c-3a31-47bf-b16e-e082731226e0" /># Swirl & Twist Laundry Shop
-
 Swirl & Twist is a Laravel-based multi-role web app (Admin, Staff, Customer) to manage laundry bookings, payments, equipment, and customer operations with a modern responsive UI.
 
 ## Setup Instructions
@@ -57,9 +55,9 @@ Swirl & Twist is a Laravel-based multi-role web app (Admin, Staff, Customer) to 
 ## Login / SignUp
 
 <img width="1919" height="917" alt="Screenshot 2026-04-25 123101" src="https://github.com/user-attachments/assets/c0e30e7e-4b1f-4b5b-9396-5067f2d82029" />
-<img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/facf2f85-a903-470a-964d-b6f17fda7bbd" />
+<img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/8cbeac3c-3a31-47bf-b16e-e082731226e0" /># Swirl & Twist Laundry Shop
 
-Dashboard
+## Dashboard
 <img width="1895" height="919" alt="Screenshot 2026-04-25 123128" src="https://github.com/user-attachments/assets/6953f902-81da-4316-9a81-c2bef7d26c72" />
 <img width="1888" height="911" alt="Screenshot 2026-04-25 123203" src="https://github.com/user-attachments/assets/020392a4-8c2e-4c34-adb6-ab8acbbdb458" />
 <img width="1895" height="908" alt="Screenshot 2026-04-25 123236" src="https://github.com/user-attachments/assets/3f92a6a6-3d93-4acd-895c-9be62b9ab01e" />
